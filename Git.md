@@ -1,5 +1,3 @@
-# Git
-
 ## Basic Git commands
 
 Here are some common commands for using Git:
